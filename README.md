@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/BSS2707/leetcode_code_slove/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/BSS2707/leetcode_code_slove/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/BSS2707/leetcode_code_slove/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/BSS2707/leetcode_code_slove/tree/master/0125-valid-palindrome) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/BSS2707/leetcode_code_slove/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## String
 |  |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0093-restore-ip-addresses](https://github.com/BSS2707/leetcode_code_slove/tree/master/0093-restore-ip-addresses) |
 | [0097-interleaving-string](https://github.com/BSS2707/leetcode_code_slove/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/BSS2707/leetcode_code_slove/tree/master/0115-distinct-subsequences) |
+| [0125-valid-palindrome](https://github.com/BSS2707/leetcode_code_slove/tree/master/0125-valid-palindrome) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/BSS2707/leetcode_code_slove/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/BSS2707/leetcode_code_slove/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/BSS2707/leetcode_code_slove/tree/master/3499-maximize-active-section-with-trade-i) |
