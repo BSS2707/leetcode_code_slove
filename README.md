@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/BSS2707/leetcode_code_slove/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/BSS2707/leetcode_code_slove/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/BSS2707/leetcode_code_slove/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/BSS2707/leetcode_code_slove/tree/master/0140-word-break-ii) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/BSS2707/leetcode_code_slove/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/BSS2707/leetcode_code_slove/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/BSS2707/leetcode_code_slove/tree/master/3499-maximize-active-section-with-trade-i) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/BSS2707/leetcode_code_slove/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/BSS2707/leetcode_code_slove/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/BSS2707/leetcode_code_slove/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/BSS2707/leetcode_code_slove/tree/master/0140-word-break-ii) |
 ## Math
 |  |
 | ------- |
@@ -190,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/BSS2707/leetcode_code_slove/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/BSS2707/leetcode_code_slove/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/BSS2707/leetcode_code_slove/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/BSS2707/leetcode_code_slove/tree/master/0140-word-break-ii) |
 | [1260-shift-2d-grid](https://github.com/BSS2707/leetcode_code_slove/tree/master/1260-shift-2d-grid) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/BSS2707/leetcode_code_slove/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3312-sorted-gcd-pair-queries](https://github.com/BSS2707/leetcode_code_slove/tree/master/3312-sorted-gcd-pair-queries) |
@@ -239,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/BSS2707/leetcode_code_slove/tree/master/0133-clone-graph) |
 | [0138-copy-list-with-random-pointer](https://github.com/BSS2707/leetcode_code_slove/tree/master/0138-copy-list-with-random-pointer) |
 | [0139-word-break](https://github.com/BSS2707/leetcode_code_slove/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/BSS2707/leetcode_code_slove/tree/master/0140-word-break-ii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/BSS2707/leetcode_code_slove/tree/master/3312-sorted-gcd-pair-queries) |
 ## Binary Search
 |  |
@@ -340,6 +344,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/BSS2707/leetcode_code_slove/tree/master/0014-longest-common-prefix) |
 | [0139-word-break](https://github.com/BSS2707/leetcode_code_slove/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/BSS2707/leetcode_code_slove/tree/master/0140-word-break-ii) |
 ## Backtracking
 |  |
 | ------- |
@@ -361,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0113-path-sum-ii](https://github.com/BSS2707/leetcode_code_slove/tree/master/0113-path-sum-ii) |
 | [0126-word-ladder-ii](https://github.com/BSS2707/leetcode_code_slove/tree/master/0126-word-ladder-ii) |
 | [0131-palindrome-partitioning](https://github.com/BSS2707/leetcode_code_slove/tree/master/0131-palindrome-partitioning) |
+| [0140-word-break-ii](https://github.com/BSS2707/leetcode_code_slove/tree/master/0140-word-break-ii) |
 ## Linked List
 |  |
 | ------- |
@@ -451,6 +457,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/BSS2707/leetcode_code_slove/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/BSS2707/leetcode_code_slove/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/BSS2707/leetcode_code_slove/tree/master/0140-word-break-ii) |
 ## Bubble Sort
 |  |
 | ------- |
