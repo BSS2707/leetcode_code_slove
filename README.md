@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/BSS2707/leetcode_code_slove/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/BSS2707/leetcode_code_slove/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/BSS2707/leetcode_code_slove/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/BSS2707/leetcode_code_slove/tree/master/0142-linked-list-cycle-ii) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/BSS2707/leetcode_code_slove/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## String
 |  |
@@ -245,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/BSS2707/leetcode_code_slove/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/BSS2707/leetcode_code_slove/tree/master/0140-word-break-ii) |
 | [0141-linked-list-cycle](https://github.com/BSS2707/leetcode_code_slove/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/BSS2707/leetcode_code_slove/tree/master/0142-linked-list-cycle-ii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/BSS2707/leetcode_code_slove/tree/master/3312-sorted-gcd-pair-queries) |
 ## Binary Search
 |  |
@@ -388,6 +390,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/BSS2707/leetcode_code_slove/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0138-copy-list-with-random-pointer](https://github.com/BSS2707/leetcode_code_slove/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/BSS2707/leetcode_code_slove/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/BSS2707/leetcode_code_slove/tree/master/0142-linked-list-cycle-ii) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -589,4 +592,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/BSS2707/leetcode_code_slove/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/BSS2707/leetcode_code_slove/tree/master/0142-linked-list-cycle-ii) |
 <!---LeetCode Topics End-->
